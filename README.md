@@ -12,9 +12,8 @@ worth keeping in open, reusable form.
 
 **What I'm working on now**
 
-- 🛠️ Open-source reference implementations in progress: an agent
-  architecture with tiered memory and specialist routing, and an MCP tool
-  gateway with permission, audit, and evaluation layers.
+- 🛠️ Reference implementation in progress: an agent architecture with
+  tiered memory and specialist routing.
 - ✍️ Writing at [Medium](https://medium.com/@impiyush)
 - 📫 [impiyush.com](https://impiyush.com) ·
   [LinkedIn](https://www.linkedin.com/in/impiyushag/)
