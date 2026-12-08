@@ -6,9 +6,9 @@
 Over a decade shipping production AI systems: fraud detection at FICO,
 AI/ML and GenAI at Nike — multi-agent assistants in production, an
 enterprise AI gateway, and the wholesale recommendations program at team
-scale. Now building **[FusionHive](https://fusionhive.ai)** — an AI
-services firm building custom AI workflows and agent automations for
-operations-heavy SMBs.
+scale. I keep a hands-on agent practice going day to day: multi-agent
+workflows, MCP-based integrations, evaluation layers — building what's
+worth keeping in open, reusable form.
 
 **What I'm working on now**
 
