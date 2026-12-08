@@ -1,7 +1,20 @@
 # Hi, I'm Piyush 👋
 
-**AI Leader · Builder · Consultant** — making AI work. Reliably. At scale.
+**AI/ML Engineering Leader (LLMs, Agents, MCP) · Head of AI @ FusionHive**
+— making AI work. Reliably. At scale.
 
-I've spent over a decade shipping ML and AI systems that survive production: fraud detection, enterprise AI/ML and GenAI at Nike, and now building **[FusionHive](https://fusionhive.ai)** — AI Strategies, workflows, consulting and agentic systems for operations-heavy teams.
+Over a decade shipping production AI systems: fraud detection at FICO,
+AI/ML and GenAI at Nike — multi-agent assistants in production, an
+enterprise AI gateway, and the wholesale recommendations program at team
+scale. Now building **[FusionHive](https://fusionhive.ai)** — an AI
+services firm building custom AI workflows and agent automations for
+operations-heavy SMBs.
 
-**→ Full story, journey, and what I do: [impiyush.com](https://impiyush.com)**
+**What I'm working on now**
+
+- 🛠️ Open-source reference implementations in progress: an agent
+  architecture with tiered memory and specialist routing, and an MCP tool
+  gateway with permission, audit, and evaluation layers.
+- ✍️ Writing at [Medium](https://medium.com/@impiyush)
+- 📫 [impiyush.com](https://impiyush.com) ·
+  [LinkedIn](https://www.linkedin.com/in/impiyushag/)
